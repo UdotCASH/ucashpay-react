@@ -1,0 +1,25 @@
+{
+  "name": "ucashpay-react",
+  "version": "0.1.0",
+  "description": "React components and helpers for U.CASH Pay: a Pay-with-U.CASH button + server-side checkout creation. Non-custodial.",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsup src/index.tsx --format cjs,esm --dts",
+    "dev": "tsup src/index.tsx --format cjs,esm --dts --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["ucash", "u.cash", "react", "payments", "crypto", "bitcoin", "checkout", "non-custodial"],
+  "peerDependencies": {
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0"
+  },
+  "license": "MIT"
+}
